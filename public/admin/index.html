@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Indore Waterproofing</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">IW</span> WATERPROOFING <span>ADMIN</span></a>
+            <nav class="site-nav" style="display:flex;">
+                <a href="/">View Website</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <p class="eyebrow">Protected Area</p>
+            <h1 style="margin:0 0 8px; color:var(--green-900);">Business Enquiries Dashboard</h1>
+            <p style="margin:0; color:var(--text-muted);">
+                Manage customer leads, update job status, and record quotation amounts.
+                Protected by Cloudflare Access JWT verification on <code>/api/admin/*</code>.
+            </p>
+
+            <div class="admin-toolbar">
+                <div>
+                    <strong>Showing Enquiries:</strong> <span id="total">0</span>
+                </div>
+                <div class="admin-filters">
+                    <input id="searchInput" type="search" placeholder="Search name, phone, location...">
+                    <select id="statusFilter" aria-label="Filter by status">
+                        <option value="ALL">All Statuses</option>
+                        <option value="New">New</option>
+                        <option value="Contacted">Contacted</option>
+                        <option value="Site Visit">Site Visit</option>
+                        <option value="Quotation Sent">Quotation Sent</option>
+                        <option value="Follow-up">Follow-up</option>
+                        <option value="Confirmed">Confirmed</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Lost">Lost</option>
+                    </select>
+                    <button id="refreshBtn" type="button" class="btn btn-outline-dark" style="padding:10px 16px;">Refresh</button>
+                    <button id="exportBtn" type="button" class="btn btn-primary" style="padding:10px 16px;">Export CSV</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Service</th>
+                            <th>Location</th>
+                            <th>Message</th>
+                            <th>Quotation (INR)</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="enquiryRows"></tbody>
+                </table>
+            </div>
+
+            <p id="adminStatus" class="form-status" role="status" aria-live="polite"></p>
+        </div>
+    </main>
+
+    <script src="/admin.js"></script>
+</body>
+</html>

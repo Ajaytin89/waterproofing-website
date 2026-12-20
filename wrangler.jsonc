@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "indore-waterproofing",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "waterproofing-db",
+      // Replace with the real database_id from: npx wrangler d1 create waterproofing-db
+      "database_id": "78cc7ba7-7582-4d0e-bb07-46286104df98",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

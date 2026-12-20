@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Indore Waterproofing</title>
+    <meta name="description" content="Request a waterproofing site inspection and quote in Indore, Madhya Pradesh.">
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">IW</span> INDORE <span>WATERPROOFING</span></a>
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+            <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+                <a href="/">Home</a>
+                <a href="/about/">About Us</a>
+                <a href="/services/">Services</a>
+                <a href="/projects/">Projects</a>
+                <a href="/blog/">Blog</a>
+                <a href="/contact/" class="nav-cta" aria-current="page">Request Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="/">Home</a> / Contact</div>
+                <h1>Contact &amp; Request a Quote</h1>
+                <p>Tell us about your waterproofing requirement in Indore and we will arrange a site inspection.</p>
+            </div>
+        </section>
+
+        <section class="section section-neutral">
+            <div class="container contact-grid">
+                <div class="form-card">
+                    <h3>Submit Your Enquiry</h3>
+                    <p class="form-sub">Protected by Cloudflare Turnstile anti-spam verification.</p>
+                    <form id="enquiryForm">
+                        <div class="form-group">
+                            <label for="customerName">Full Name *</label>
+                            <input id="customerName" name="name" maxlength="100" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerPhone">10-Digit Mobile Number *</label>
+                            <input id="customerPhone" name="phone" type="tel" pattern="[0-9]{10}" inputmode="numeric" placeholder="Example: 9876543210" autocomplete="tel" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerService">Service *</label>
+                            <select id="customerService" name="service" required>
+                                <option value="Terrace Waterproofing">Terrace Waterproofing</option>
+                                <option value="Bathroom Waterproofing">Bathroom Waterproofing</option>
+                                <option value="Roof Waterproofing">Roof Waterproofing</option>
+                                <option value="Basement Waterproofing">Basement Waterproofing</option>
+                                <option value="Water Tank Waterproofing">Water Tank Waterproofing</option>
+                                <option value="Commercial Waterproofing">Commercial Waterproofing</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerLocation">City / Location *</label>
+                            <input id="customerLocation" name="location" maxlength="100" placeholder="Example: Indore, Bhopal, Ujjain, Dewas" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerMessage">Describe the Problem</label>
+                            <textarea id="customerMessage" name="message" maxlength="1000" rows="4"></textarea>
+                        </div>
+                        <label class="consent-label">
+                            <input type="checkbox" name="consent" required>
+                            <span>I agree to be contacted about this enquiry per the <a href="/privacy-policy/">Privacy Policy</a>.</span>
+                        </label>
+                        <!-- Replace with your real Cloudflare Turnstile site key before going live -->
+                        <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA"></div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Enquiry</button>
+                        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <aside class="info-panel info-panel-light">
+                    <h3>Business Information</h3>
+                    <ul class="info-list">
+                        <li><strong>Name:</strong> Indore Waterproofing (Temporary)</li>
+                        <li><strong>City:</strong> Indore, Madhya Pradesh, India</li>
+                        <li><strong>Address:</strong> To be finalized</li>
+                        <li><strong>Phone / WhatsApp:</strong> Configure in <code>public/script.js</code></li>
+                    </ul>
+                    <div class="btn-group">
+                        <a class="btn btn-whatsapp" data-whatsapp-link>WhatsApp</a>
+                        <a class="btn btn-dark" data-call-link>Call Now</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom" style="padding-top:0;">
+                <span>&copy; 2026 Indore Waterproofing — Indore, MP</span>
+                <span><a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-and-conditions/">Terms</a></span>
+            </div>
+        </div>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

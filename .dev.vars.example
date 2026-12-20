@@ -1,0 +1,14 @@
+# Copy this file to `.dev.vars` for local development (never commit `.dev.vars`).
+# In production, set these with: npx wrangler secret put <NAME>
+
+# Cloudflare Turnstile secret key (use Cloudflare's test secret locally if needed)
+# Official test secret (always passes): 1x0000000000000000000000000000000AA
+TURNSTILE_SECRET=1x0000000000000000000000000000000AA
+
+# Cloudflare Access (Zero Trust) settings for /api/admin/*
+# Get these from Cloudflare Zero Trust -> Access -> Applications
+CF_ACCESS_TEAM_DOMAIN=
+CF_ACCESS_AUD=
+
+# Optional: ONLY for local testing on localhost. Never set in production.
+# ALLOW_LOCAL_DEV_ADMIN=true
